@@ -17,6 +17,7 @@ function App() {
         >
           Learn React & Learn Git
         </a>
+        <p>lorem</p>
       </header>
     </div>
   );
